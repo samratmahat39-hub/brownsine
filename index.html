@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Butwal Hotel - Your Perfect Stay</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🏨 Butwal Hotel</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#booking" class="nav-link" onclick="showBooking()">Booking</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <img src="https://via.placeholder.com/1200x600?text=Beautiful+Hotel+in+Butwal" alt="Butwal Hotel" class="hero-image">
+            <div class="hero-overlay">
+                <h1>Welcome to Butwal Hotel</h1>
+                <p>Your Perfect Getaway in the Heart of Butwal</p>
+                <button class="cta-button" onclick="showBooking()">Book Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <h2>Our Premium Facilities</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🛏️</div>
+                <h3>Comfortable Rooms</h3>
+                <p>AC & Non-AC rooms with premium bedding</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🍽️</div>
+                <h3>Breakfast Included</h3>
+                <p>Complimentary breakfast with every room</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">☕</div>
+                <h3>Café</h3>
+                <p>In-house café with delicious meals</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📶</div>
+                <h3>Free WiFi</h3>
+                <p>High-speed internet throughout the hotel</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💆</div>
+                <h3>Massage Services</h3>
+                <p>Professional massage and spa facilities</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🏊</div>
+                <h3>Swimming Pool</h3>
+                <p>Outdoor swimming pool for relaxation</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎮</div>
+                <h3>Game House</h3>
+                <p>Entertainment area for children</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🗺️</div>
+                <h3>Tour Guide</h3>
+                <p>Professional guide for local exploration</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+        <h2>Check Our Rooms</h2>
+        <div id="booking-content" class="booking-content" style="display: none;">
+            <div class="rooms-grid">
+                <!-- AC Rooms -->
+                <div class="room-card">
+                    <img src="https://via.placeholder.com/300x250?text=AC+Deluxe+Room" alt="AC Deluxe Room">
+                    <h3>AC Deluxe Room</h3>
+                    <p class="room-type">Air Conditioned</p>
+                    <ul class="room-features">
+                        <li>✓ King size bed</li>
+                        <li>✓ Attached bathroom</li>
+                        <li>✓ Free WiFi</li>
+                        <li>✓ Breakfast included</li>
+                    </ul>
+                    <div class="room-pricing">
+                        <span class="price">NPR 3,500</span>
+                        <span class="per-night">per night</span>
+                    </div>
+                    <button class="book-button" onclick="bookRoom('AC Deluxe Room', 3500)">Book Now</button>
+                </div>
+
+                <!-- AC Premium Room -->
+                <div class="room-card">
+                    <img src="https://via.placeholder.com/300x250?text=AC+Premium+Room" alt="AC Premium Room">
+                    <h3>AC Premium Room</h3>
+                    <p class="room-type">Air Conditioned</p>
+                    <ul class="room-features">
+                        <li>✓ Double bed</li>
+                        <li>✓ TV & AC</li>
+                        <li>✓ Hot water</li>
+                        <li>✓ Breakfast included</li>
+                    </ul>
+                    <div class="room-pricing">
+                        <span class="price">NPR 4,500</span>
+                        <span class="per-night">per night</span>
+                    </div>
+                    <button class="book-button" onclick="bookRoom('AC Premium Room', 4500)">Book Now</button>
+                </div>
+
+                <!-- Non-AC Standard Room -->
+                <div class="room-card">
+                    <img src="https://via.placeholder.com/300x250?text=Standard+Room" alt="Standard Room">
+                    <h3>Standard Room</h3>
+                    <p class="room-type">Non Air Conditioned</p>
+                    <ul class="room-features">
+                        <li>✓ Single/Double bed</li>
+                        <li>✓ Fan cooling</li>
+                        <li>✓ Attached bathroom</li>
+                        <li>✓ Breakfast included</li>
+                    </ul>
+                    <div class="room-pricing">
+                        <span class="price">NPR 1,800</span>
+                        <span class="per-night">per night</span>
+                    </div>
+                    <button class="book-button" onclick="bookRoom('Standard Room', 1800)">Book Now</button>
+                </div>
+
+                <!-- Non-AC Budget Room -->
+                <div class="room-card">
+                    <img src="https://via.placeholder.com/300x250?text=Budget+Room" alt="Budget Room">
+                    <h3>Budget Room</h3>
+                    <p class="room-type">Non Air Conditioned</p>
+                    <ul class="room-features">
+                        <li>✓ Basic furniture</li>
+                        <li>✓ Shared bathroom</li>
+                        <li>✓ Fan cooling</li>
+                        <li>✓ Breakfast included</li>
+                    </ul>
+                    <div class="room-pricing">
+                        <span class="price">NPR 1,200</span>
+                        <span class="per-night">per night</span>
+                    </div>
+                    <button class="book-button" onclick="bookRoom('Budget Room', 1200)">Book Now</button>
+                </div>
+            </div>
+        </div>
+        <button id="toggle-rooms" class="view-rooms-button" onclick="toggleRooms()">View All Rooms</button>
+    </section>
+
+    <!-- Booking Form Modal -->
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeBooking()">&times;</span>
+            <h2>Complete Your Booking</h2>
+            <form id="booking-form" onsubmit="submitBooking(event)">
+                <input type="hidden" id="room-name" value="">
+                <input type="hidden" id="room-price" value="">
+
+                <label for="guest-name">Full Name:</label>
+                <input type="text" id="guest-name" required>
+
+                <label for="guest-email">Email:</label>
+                <input type="email" id="guest-email" required>
+
+                <label for="guest-phone">Phone:</label>
+                <input type="tel" id="guest-phone" required>
+
+                <label for="check-in">Check-in Date:</label>
+                <input type="date" id="check-in" required>
+
+                <label for="check-out">Check-out Date:</label>
+                <input type="date" id="check-out" required>
+
+                <label for="guests">Number of Guests:</label>
+                <input type="number" id="guests" min="1" max="4" required>
+
+                <label for="special-requests">Special Requests:</label>
+                <textarea id="special-requests" rows="4"></textarea>
+
+                <label>
+                    <input type="checkbox" id="tour-guide" name="tour-guide">
+                    Add Tour Guide Service (NPR 500/day)
+                </label>
+
+                <div class="price-summary">
+                    <p>Room: <span id="display-price"></span></p>
+                    <p>Total: <span id="total-price"></span></p>
+                </div>
+
+                <button type="submit" class="submit-button">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>📍 Butwal, Nepal</p>
+                <p>📞 +977-71-XXXXXX</p>
+                <p>📧 info@butwalhotel.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#booking">Booking</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <p class="footer-bottom">&copy; 2026 Butwal Hotel. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
